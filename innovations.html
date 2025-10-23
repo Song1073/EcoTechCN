@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>China's Tech | EcoTechCN</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body class="bg-white text-gray-800">
+
+<!-- Navbar -->
+<header class="bg-green-600 text-white">
+  <nav class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    <a href="index.html" class="text-2xl font-bold">EcoTechCN</a>
+    <button id="menu-btn" class="md:hidden text-white focus:outline-none">☰</button>
+    <ul id="menu" class="hidden md:flex space-x-6">
+      <li><a href="index.html" class="hover:text-gray-200">Home</a></li>
+      <li><a href="innovations.html" class="hover:text-gray-200 font-semibold underline">China's Tech</a></li>
+      <li><a href="China's%20Global%20Green%20Contributions.html" class="hover:text-gray-200">China's Contributions</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="relative h-[50vh] flex items-center justify-center bg-cover bg-center text-center text-white"
+         style="background-image:url('images/china-sustainability.jpg')">
+  <div class="bg-black bg-opacity-50 p-10 rounded-xl">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">China's Green Technologies</h1>
+    <p class="text-lg md:text-xl">Key areas driving sustainable development and student research opportunities.</p>
+  </div>
+</section>
+
+<!-- Innovations Grid -->
+<main class="max-w-6xl mx-auto py-12 px-6 grid md:grid-cols-3 gap-8">
+
+  <!-- Renewable Energy -->
+  <div class="p-6 border rounded-xl shadow hover:shadow-lg transition flex flex-col justify-between">
+    <div>
+      <img src="images/china-renewable.jpg" class="w-full h-48 object-cover rounded-md mb-4" alt="China Renewable Energy">
+      <h2 class="text-xl font-bold mb-2 text-green-600">Renewable Energy 🌞💨</h2>
+      <p class="mb-4">China's leadership in solar farms, wind parks, and hydroelectric projects — powering a low-carbon future.</p>
+    </div>
+    <a href="renewable.html" class="inline-block bg-green-500 hover:bg-green-700 text-white px-5 py-2 rounded-lg mt-auto">Learn More →</a>
+  </div>
+
+  <!-- Electric Vehicles -->
+  <div class="p-6 border rounded-xl shadow hover:shadow-lg transition flex flex-col justify-between">
+    <div>
+      <img src="images/china-ev.jpg" class="w-full h-48 object-cover rounded-md mb-4" alt="China Electric Vehicles">
+      <h2 class="text-xl font-bold mb-2 text-green-600">Electric Vehicles 🚗🔋</h2>
+      <p class="mb-4">From BYD to NIO: How Chinese automakers and battery tech are accelerating global EV adoption.</p>
+    </div>
+    <a href="ev.html" class="inline-block bg-green-500 hover:bg-green-700 text-white px-5 py-2 rounded-lg mt-auto">Learn More →</a>
+  </div>
+
+  <!-- Smart Cities -->
+  <div class="p-6 border rounded-xl shadow hover:shadow-lg transition flex flex-col justify-between">
+    <div>
+      <img src="images/china-smartcity.jpg" class="w-full h-48 object-cover rounded-md mb-4" alt="China Smart Cities">
+      <h2 class="text-xl font-bold mb-2 text-green-600">Smart Cities 🏙️💻</h2>
+      <p class="mb-4">Shenzhen, Shanghai, and beyond: IoT-integrated urban systems optimizing energy use and waste management.</p>
+    </div>
+    <a href="smartcities.html" class="inline-block bg-green-500 hover:bg-green-700 text-white px-5 py-2 rounded-lg mt-auto">Learn More →</a>
+  </div>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-green-700 text-white text-center py-4 mt-10">
+  <p>"The greatest threat to our planet is the belief that someone else will save it." — Robert Swan</p>
+</footer>
+
+<script>
+  // Mobile Menu Toggle
+  const btn = document.getElementById('menu-btn');
+  const menu = document.getElementById('menu');
+  btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+</script>
+</body>
+</html>

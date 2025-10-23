@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>China's Green Contributions | EcoTechCN</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="js/main.js"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<!-- Navbar -->
+<header class="bg-green-600 text-white shadow-md">
+    <nav class="max-w-7xl mx-auto flex justify-between items-center p-4">
+        <a href="index.html" class="text-2xl font-bold tracking-tight">EcoTechCN</a>
+        <button id="menu-btn" class="md:hidden text-white focus:outline-none">☰</button>
+        <ul id="menu" class="hidden md:flex space-x-8">
+            <li><a href="index.html" class="hover:text-gray-200 transition-colors">Home</a></li>
+            <li><a href="innovations.html" class="hover:text-gray-200 transition-colors">China's Tech</a></li>
+            <li><a href="China's Global Green Contributions.html" class="hover:text-gray-200 transition-colors font-semibold underline">China's Contributions</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Hero -->
+<section class="h-[50vh] bg-cover bg-center flex items-center justify-center text-white relative overflow-hidden">
+    <div class="absolute inset-0 bg-black/50"></div>
+    <div class="bg-black/50 p-6 md:p-10 rounded-xl max-w-3xl mx-auto text-center relative z-10 backdrop-blur-sm">
+        <h1 class="text-3xl md:text-5xl font-bold mb-4 leading-tight">China's Global Green Contributions</h1>
+        <p class="text-lg md:text-xl opacity-90">Driving sustainable innovation for a low-carbon future worldwide</p>
+    </div>
+    <img src="images/china-sustainability.jpg" alt="Sustainable development" class="absolute inset-0 w-full h-full object-cover">
+</section>
+
+<!-- Content -->
+<main class="max-w-6xl mx-auto p-6 md:p-10 space-y-10">
+    <div class="text-center max-w-3xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-bold text-green-700 mb-6">Pioneering Sustainable Technology Globally</h2>
+        <div class="max-w-2xl mx-auto text-left">
+            <p>
+                China has emerged as a pivotal leader in advancing sustainable technologies, making transformative strides in renewable energy, electric mobility, and urban sustainability.
+                These efforts not only fuel domestic green growth but also accelerate the global transition to a more sustainable, low-carbon future.
+            </p>
+        </div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+        <!-- Renewable Energy Contribution -->
+        <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-all duration-300 border border-gray-100">
+            <div class="w-14 h-14 bg-green-100 rounded-full flex items-center justify-center mb-5">
+                <span class="text-2xl">♻️</span>
+            </div>
+            <h3 class="text-xl font-semibold text-green-700 mb-3">Renewable Energy Leadership</h3>
+            <p class="text-gray-600 mb-3 leading-relaxed text-left">
+                As the world's largest producer and consumer of renewable energy, China leads in solar, wind, and hydro power development.
+            </p>
+        </div>
+
+        <!-- Electric Vehicles Contribution -->
+        <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-all duration-300 border border-gray-100">
+            <div class="w-14 h-14 bg-green-100 rounded-full flex items-center justify-center mb-5">
+                <span class="text-2xl">🚗</span>
+            </div>
+            <h3 class="text-xl font-semibold text-green-700 mb-3">EV Revolution Catalyst</h3>
+            <p class="text-gray-600 mb-3 leading-relaxed text-left">
+                China dominates the global EV market, driving innovation in electric mobility and battery technology.
+            </p>
+        </div>
+
+        <!-- Smart Cities Contribution -->
+        <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-all duration-300 border border-gray-100">
+            <div class="w-14 h-14 bg-green-100 rounded-full flex items-center justify-center mb-5">
+                <span class="text-2xl">🏙️</span>
+            </div>
+            <h3 class="text-xl font-semibold text-green-700 mb-3">Smart Urban Innovation</h3>
+            <p class="text-gray-600 mb-3 leading-relaxed text-left">
+                Pioneering smart city development with 500+ cities integrating IoT and AI for sustainability.
+            </p>
+        </div>
+    </div>
+
+    <!-- Additional insights section -->
+    <div class="bg-gradient-to-r from-green-50 to-green-100 p-6 md:p-8 rounded-xl border border-green-200">
+        <h3 class="text-xl font-bold text-green-800 mb-4">Global Impact Highlights</h3>
+        <div class="grid md:grid-cols-2 gap-6">
+            <div>
+                <p class="text-gray-700 leading-relaxed text-left">
+                    China's green tech exports have helped reduce global renewable energy costs by 40% since 2010,
+                    making sustainable solutions accessible to developing nations. Its Belt and Road Initiative
+                    now includes 30+ renewable energy projects across 25 countries.
+                </p>
+            </div>
+            <div>
+                <p class="text-gray-700 leading-relaxed text-left">
+                    By 2025, China aims to export 50% of the world's renewable energy equipment,
+                    while its EV battery technology is licensed to 20+ international automakers,
+                    accelerating global electrification.
+                </p>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="bg-green-700 text-white text-center py-6 mt-12">
+    <p class="max-w-2xl mx-auto px-4 italic">
+        "We cannot solve our problems with the same thinking we used when we created them." — Albert Einstein
+    </p>
+</footer>
+
+<script>
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+    btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+</script>
+</body>
+</html>
